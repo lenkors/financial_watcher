@@ -1,0 +1,35 @@
+{
+  "name": "mobile",
+  "main": "app/app.ts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "preview": "ns preview",
+    "preview:clean": "ns preview --no-hmr --force",
+    "lint": "oxlint && eslint .",
+    "lint:fix": "oxlint --fix && eslint . --fix",
+    "android": "ns run android",
+    "ios": "ns run ios",
+    "clean": "ns clean"
+  },
+  "dependencies": {
+    "@nativescript/core": "~8.9.0",
+    "nativescript-vue": "^3.1.2",
+    "pinia": "^4.1.0"
+  },
+  "devDependencies": {
+    "@nativescript/preview-cli": "1.0.15",
+    "@nativescript/tailwind": "^2.1.0",
+    "@nativescript/types": "~8.9.0",
+    "@nativescript/webpack": "~5.0.31",
+    "@types/node": "^20.0.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-boundaries": "^7.4.5",
+    "eslint-plugin-vue": "^10.13.0",
+    "oxlint": "^1.96.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.8.0",
+    "typescript-eslint": "^8.74.0",
+    "vue-eslint-parser": "^10.5.1"
+  }
+}

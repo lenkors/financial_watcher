@@ -1,0 +1,7 @@
+allowBuilds:
+  '@nativescript/core': true
+  '@parcel/watcher': true
+  core-js-pure: true
+
+publicHoistPattern:
+  - '*'
